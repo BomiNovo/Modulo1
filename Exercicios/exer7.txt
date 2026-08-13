@@ -1,0 +1,15 @@
+﻿string senhaCorreta = "aulaCSharp";
+string senhaDigitada = "aulaCSharp";
+
+if(senhaDigitada == senhaCorreta)
+{
+    Console.WriteLine($"Senha Digitada: {senhaDigitada}");
+    Console.WriteLine("Senha Correta! Acesso liberado");
+}
+else
+{
+    Console.WriteLine("Senha incorreta!");
+    Console.WriteLine("Acesso Negado!!!");
+}
+
+Console.ReadKey();

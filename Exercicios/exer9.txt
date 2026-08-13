@@ -1,0 +1,19 @@
+﻿int tipoTrajeto = 1;
+
+switch (tipoTrajeto)
+{
+	case 1:
+        Console.WriteLine("Vá a pé ou de bicicleta");
+        break;
+    case 2:
+        Console.WriteLine("Use transporte público ou carro");
+        break;
+    case 3:
+        Console.WriteLine("Considere avião ou ônibus de viagem");
+        break;
+    default:
+        Console.WriteLine("Trajeto Invalido!!!");
+        break;
+}
+
+Console.ReadKey();
