@@ -7,7 +7,6 @@ int idade = anoAtual - anoNascimento;
 
 Console.WriteLine($"Nome: {nomeProfissional}");
 Console.WriteLine($"Email: {emailContato}");
-Console.WriteLine($"Idade: {idade}");
 Console.WriteLine($"Idade: {idade} anos");
 Console.WriteLine(estaDisponivel ? "Disponivel para projetos!" : "Não disponivel para projetos");
 Console.ReadLine();

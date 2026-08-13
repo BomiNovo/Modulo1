@@ -1,0 +1,12 @@
+﻿int quantidadeSalgadinhoa = 3;
+int qauntidadeRefrigerante = 2;
+double precoSalgadinho = 2;
+double precoRefrigerante = 4;
+
+double custoSalgadinho = quantidadeSalgadinhoa * precoSalgadinho;
+double custoRefrigerante = qauntidadeRefrigerante * precoRefrigerante;
+double valorTotal = custoRefrigerante + custoSalgadinho;
+
+Console.WriteLine($"O valor total da compra foi de: R${valorTotal:F2}");
+Console.ReadLine();
+Console.ReadKey();
