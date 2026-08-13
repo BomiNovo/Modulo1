@@ -1,0 +1,7 @@
+﻿double precoitem1 = 19.90;
+double precoitem2 = 30.67;
+double precoitem3 = 9.99;
+double valorTotal = precoitem1 + precoitem2 + precoitem3;
+
+Console.WriteLine($"O valor total da conpra é: {valorTotal:F2}");
+Console.ReadLine();

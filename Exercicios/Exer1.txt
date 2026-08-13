@@ -1,0 +1,10 @@
+﻿string Nome = "Marrega";
+int Idade = 16;
+double Peso = 63.5;
+bool isEstimacao = true;
+
+Console.WriteLine("Meu nome: " + Nome);
+Console.WriteLine($"Minha idade: {Idade} anos");
+Console.WriteLine($"Meu peso: {Peso} kg");
+Console.WriteLine($"Tenho animal de estimação: {isEstimacao}");
+Console.ReadLine();
