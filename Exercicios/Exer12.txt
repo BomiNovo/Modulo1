@@ -1,11 +1,9 @@
 ﻿string UsuarioCorreto = "Aluno";
 string senhaCorreta = "1234";
-
-
 string usuarioDigitado = "";
 string senhaDigitada = "";
 
-while (senhaDigitada != senhaCorreta && usuarioDigitado != UsuarioCorreto)
+while (senhaDigitada != senhaCorreta || usuarioDigitado != UsuarioCorreto)
 {
     Console.WriteLine("digite o usuario: ");
     usuarioDigitado = Convert.ToString(Console.ReadLine());
