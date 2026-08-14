@@ -1,0 +1,11 @@
+﻿class Program
+{
+    static void Main(string[] args)
+    {
+        SaudarMundo();
+    }
+    static void SaudarMundo()
+    {
+        Console.WriteLine("Olá, mundo da programação!");
+    }
+}
