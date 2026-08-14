@@ -1,0 +1,15 @@
+﻿double totalCompra = 0;
+char continuarComprando = 's';
+
+while (continuarComprando == 's')
+{
+    Console.WriteLine("Digite o preço do produto: ");
+    double precoItem = Convert.ToDouble(Console.ReadLine());
+
+    totalCompra += precoItem;
+
+    Console.WriteLine("Deseja continuar comorando? s/n: ");
+    continuarComprando = Console.ReadLine().ToLower()[0];
+}
+
+Console.WriteLine($"O total da compra é de: R${totalCompra:F2}");

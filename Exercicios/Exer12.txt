@@ -1,0 +1,19 @@
+﻿string UsuarioCorreto = "Aluno";
+string senhaCorreta = "1234";
+
+
+string usuarioDigitado = "";
+string senhaDigitada = "";
+
+while (senhaDigitada != senhaCorreta && usuarioDigitado != UsuarioCorreto)
+{
+    Console.WriteLine("digite o usuario: ");
+    usuarioDigitado = Convert.ToString(Console.ReadLine());
+
+    Console.WriteLine("digite a senha: ");
+    senhaDigitada = Convert.ToString(Console.ReadLine());
+
+    Console.WriteLine("Usuario e senha errados. Tente novamente");
+}
+
+Console.WriteLine("Logim efetuado com sucesso. Bem vindo(a) aluno(a).");
